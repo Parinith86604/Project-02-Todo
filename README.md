@@ -2,6 +2,10 @@
 
 A modern, responsive, and robust task management application built with pure Vanilla HTML5, CSS3, and JavaScript.
 
+## 🌐 Live Demo
+
+**[Open the live To-Do App](https://parinith86604.github.io/Project-02-Todo/)**
+
 ---
 
 ## 🚀 Features
